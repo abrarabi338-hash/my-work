@@ -1,0 +1,801 @@
+OrderID,CustomerID,StoreID,OrderDate,SalesChannel,OrderStatus,PaymentMethod
+O00001,C0096,S06,2025-07-13,Partner,Returned,Cash
+O00002,C0086,S06,2025-02-18,Partner,Delivered,Cash
+O00003,C0055,S02,2025-04-17,Online,Delivered,Cash
+O00004,C0061,S01,2025-07-06,Online,Processing,Debit Card
+O00005,C0080,S02,2024-09-01,Online,Delivered,UPI
+O00006,C0096,S06,2024-04-27,Online,Processing,UPI
+O00007,C0117,S04,2025-02-10,Partner,Delivered,Net Banking
+O00008,C0045,S05,2025-03-14,Partner,Delivered,Net Banking
+O00009,C0023,S06,2025-06-18, online ,Delivered,Net Banking
+O00010,C0079,S06,2025-01-23,Retail Store,Delivered,Debit Card
+O00011,C0113,S05,2025-12-19,Retail Store,Delivered,Net Banking
+O00012,C0098,S02,2025-12-08,Retail Store,Delivered,Cash
+O00013,C0068,S03,2025-03-11,Partner,Delivered,Debit Card
+O00014,C0028,S06,2025-05-10,Retail Store,Delivered,Net Banking
+O00015,C0069,S02,2024-10-07,Online,Processing,Net Banking
+O00016,C0044,S02,2024-02-22,Retail Store,Returned,Cash
+O00017,C0010,S05,2025-10-06,Partner,Delivered,Credit Card
+O00018,C0058,S04,2024-10-31,Partner,Processing,Debit Card
+O00019,C0028,S03,2025-11-07,Online,Delivered,Credit Card
+O00020,C0058,S06,2025-08-31,Retail Store,Delivered,Credit Card
+O00021,C0070,S02,2025-10-25,Online,Returned,Credit Card
+O00022,C0077,S06,2025-08-05,Retail Store,Delivered,Cash
+O00023,C0114,S04,2024-11-26,Partner,Delivered,UPI
+O00024,C0067,S06,2025-03-28,Retail Store,Delivered,Net Banking
+O00025,C0064,S03,2025-11-09,Retail Store,Cancelled,Net Banking
+O00026,C0033,S03,2024-04-28,Retail Store,Returned,UPI
+O00027,C0017,S03,2025-03-24,Partner,Delivered,UPI
+O00028,C0012,S02,2024-04-26,Retail Store,Returned,Credit Card
+O00029,C0025,S05,2025-06-04,Partner,Returned,UPI
+O00030,C0085,S04,2024-06-01,Retail Store,Delivered,Debit Card
+O00031,C0030,S07,2025-02-24,Online,Delivered,Cash
+O00032,C0002,S06,2024-05-27,Retail Store,Returned,
+O00033,C0080,S06,2025-02-11,Partner,Delivered,Debit Card
+O00034,C0098,S06,2025-12-21,Online,Delivered,Debit Card
+O00035,C0038,S03,2025-01-18,Retail Store,Delivered,Net Banking
+O00036,C0082,S03,2025-04-15,Retail Store,Delivered,Cash
+O00037,C0033,S04,2024-11-05,Online,Processing,Cash
+O00038,C0046,S05,2024-10-29,Partner,Delivered,Cash
+O00039,C0078,S07,2024-12-26,Online,Delivered,Net Banking
+O00040,C0094,S02,2024-04-02,Retail Store,Delivered,Cash
+O00041,C0117,S03,2024-06-17,Retail Store,Returned,Cash
+O00042,C0012,S07,2025-02-08,Online,Delivered,UPI
+O00043,C0029,S06,2024-03-05,Partner,Cancelled,Debit Card
+O00044,C0059,S03,2025-11-17,Partner,Delivered,Net Banking
+O00045,C0057,S02,2025-01-06,Online,Processing,Debit Card
+O00046,C0082,S05,2024-01-22,Online,Cancelled,Credit Card
+O00047,C0105,S07,2024-08-26,Retail Store,Delivered,Net Banking
+O00048,C0070,S03,2024-06-27,Online,Delivered,UPI
+O00049,C0034,S01,2024-05-09,Partner,Delivered,UPI
+O00050,C0066,S05,2024-04-21,Retail Store,Delivered,Net Banking
+O00051,C0083,S01,2024-03-03,Retail Store,Cancelled,Cash
+O00052,C0116,S01,2024-11-25,Partner,Delivered,Credit Card
+O00053,C0013,S07,2025-12-19,Online,Cancelled,Net Banking
+O00054,C0052,S04,2024-04-07,Retail Store,Delivered,Debit Card
+O00055,C0095,S03,2024-05-13,Partner,Delivered,Net Banking
+O00056,C0074,S05,2024-08-05,Online,Delivered,Credit Card
+O00057,C0015,S07,2024-10-12,Partner,Delivered,Cash
+O00058,C0035,S06,2024-11-12,Retail Store,Delivered,Credit Card
+O00059,C0068,S02,2025-01-20,Retail Store,Delivered,Credit Card
+O00060,C0087,S01,2024-10-05,Retail Store,Delivered,Cash
+O00061,C0040,S01,2024-08-13,Retail Store,Processing,UPI
+O00062,C0099,S02,2024-09-18,Retail Store,Delivered,UPI
+O00063,C0111,S06,2024-02-13,Retail Store,Delivered,UPI
+O00064,C0022,S07,2025-09-24,Retail Store,Cancelled,Debit Card
+O00065,C0056,S05,2025-02-14,Partner,Delivered,Debit Card
+O00066,C0025,S07,2024-12-23,Retail Store,Delivered,Credit Card
+O00067,C0020,S07,2025-11-02,Online,Delivered,Cash
+O00068,C0076,S01,2024-12-26,Partner,Delivered,Cash
+O00069,C0075,S05,2024-02-12,Retail Store,Returned,Net Banking
+O00070,C0058,S01,2024-12-17,Partner,Delivered,Credit Card
+O00071,C0068,S05,2025-09-16,Online,Delivered,Debit Card
+O00072,C0093,S07,2025-11-03,Partner,Returned,Debit Card
+O00073,C0084,S06,2025-11-09,Retail Store,Delivered,UPI
+O00074,C0086,S04,2025-06-04,Retail Store,Delivered,Debit Card
+O00075,C0020,S01,2024-10-29,Online,Delivered,Net Banking
+O00076,C0077,S04,2024-06-06,Online,Delivered,Net Banking
+O00077,C0079,S03,2025-04-04,Online,Delivered,Debit Card
+O00078,C0103,S05,2024-05-21,Retail Store,Delivered,Cash
+O00079,C0058,S05,2024-05-30,Retail Store,Delivered,Credit Card
+O00080,C0004,S03,2024-04-11,Partner,Delivered,Credit Card
+O00081,C0079,S01,2024-03-22,Online,Delivered,Credit Card
+O00082,C0108,S04,2025-09-03,Partner,Delivered,Net Banking
+O00083,C0031,S05,2025-03-02,Online,Delivered,UPI
+O00084,C0006,S06,2025-01-31,Retail Store,Delivered,UPI
+O00085,C0046,S05,2024-12-12,Partner,Delivered,Cash
+O00086,C0066,S04,2025-07-10,Retail Store,Delivered,Credit Card
+O00087,C0096,S04,2025-01-30,Retail Store,Processing,Cash
+O00088,C0014,S01,2024-12-01,Partner,Delivered,Cash
+O00089,C0086,S06,2025-02-19,Retail Store,Delivered,Credit Card
+O00090,C0101,S04,2024-02-05,Online,Delivered,Debit Card
+O00091,C0074,S02,2025-06-26,Retail Store,Delivered,Debit Card
+O00092,C0050,S05,2024-04-30,Retail Store,Delivered,Cash
+O00093,C0058,S02,2025-12-31,Retail Store,Processing,Debit Card
+O00094,C0029,S01,2024-07-24,Online,Delivered,Cash
+O00095,C0048,S04,2025-07-18,Online,Delivered,UPI
+O00096,C0093,S04,2025-06-22,Retail Store,Delivered,Net Banking
+O00097,C0010,S04,2025-04-22,Partner,Delivered,Credit Card
+O00098,C0020,S03,2024-06-17,Online,Delivered,Credit Card
+O00099,C0081,S03,2025-09-21,Partner,Delivered,Credit Card
+O00100,C0106,S07,2024-01-30,Online,Delivered,Net Banking
+O00101,C0039,S04,2024-09-07,Partner,Delivered,Cash
+O00102,C0054,S04,2025-04-20,Online,Delivered,Credit Card
+O00103,C0031,S04,2024-05-05,Retail Store,Delivered,Credit Card
+O00104,C0111,S05,2025-03-04,Online,Processing,Credit Card
+O00105,C0003,S01,2025-02-06,Partner,Delivered,Credit Card
+O00106,C0113,S07,2025-10-31,Partner,Delivered,Net Banking
+O00107,C0113,S03,2025-01-09,Retail Store,Delivered,Cash
+O00108,C0071,S03,2024-03-16,Retail Store,Delivered,Net Banking
+O00109,C0026,S05,2025-06-05,Retail Store,Delivered,UPI
+O00110,C0067,S04,2024-06-01,Partner,Returned,Credit Card
+O00111,C0063,S06,2025-07-30,Retail Store,Delivered,UPI
+O00112,C0101,S07,2025-08-15,Partner,Delivered,UPI
+O00113,C0057,S03,2025-03-04,Online,Delivered,Credit Card
+O00114,C0041,S02,2025-04-15,Partner,Delivered,Debit Card
+O00115,C0091,S02,2025-12-07,Partner,Delivered,Cash
+O00116,C0105,S03,2024-05-29,Retail Store,Delivered,UPI
+O00117,C0090,S03,2024-05-20,Online,Delivered,Net Banking
+O00118,C0030,S01,2024-04-12,Retail Store,Delivered,Cash
+O00119,C0119,S02,2025-02-20,Partner,Returned,Cash
+O00120,C0113,S07,2024-06-29,Online,Processing,Cash
+O00121,C0064,S02,2025-05-31,Retail Store,Delivered,UPI
+O00122,C0087,S07,2024-07-16,Online,Delivered,Cash
+O00123,C0050,S02,2025-04-02,Retail Store,Processing,Debit Card
+O00124,C0031,S01,2025-11-14,Online,Delivered,Credit Card
+O00125,C0096,S05,2025-01-17,Retail Store,Delivered,Cash
+O00126,C0091,S03,2024-03-20,Partner,Delivered,Net Banking
+O00127,C0015,S06,2024-07-29,Partner,Delivered,UPI
+O00128,C0033,S07,2024-01-04,Partner,Delivered,UPI
+O00129,C0009,S05,2024-03-02,Online,Processing,Cash
+O00130,C0099,S02,2025-10-18,Partner,Delivered,Cash
+O00131,C0111,S03,2024-05-01,Online,Processing,Cash
+O00132,C0093,S05,2025-03-10,Partner,Delivered,Credit Card
+O00133,C0098,S01,2024-02-02,Partner,Delivered,UPI
+O00134,C0087,S06,2024-02-19,Online,Delivered,Cash
+O00135,C0099,S06,2024-11-24,Online,Delivered,Credit Card
+O00136,C0113,S06,2024-06-28,Partner,Delivered,Net Banking
+O00137,C0097,S05,2025-04-29,Online,Cancelled,Debit Card
+O00138,C0068,S02,2025-02-01,Online,Delivered,Debit Card
+O00139,C0069,S06,2024-07-14,Online,Delivered,Net Banking
+O00140,C0093,S06,2025-07-26,Online,Delivered,Debit Card
+O00141,C0071,S03,2024-10-16,Retail Store,Delivered,Debit Card
+O00142,C0048,S03,2025-02-27,Online,Delivered,Credit Card
+O00143,C0026,S03,2024-08-23,Retail Store,Delivered,Credit Card
+O00144,C0024,S05,2025-10-19,Online,Delivered,UPI
+O00145,C0108,S06,2024-08-24,Online,Delivered,UPI
+O00146,C0086,S05,2025-05-09,Partner,Delivered,UPI
+O00147,C0118,S01,2025-06-20,Online,Delivered,Net Banking
+O00148,C0090,S02,2024-11-03,Partner,Cancelled,UPI
+O00149,C0049,S05,2025-05-02,Online,Delivered,Credit Card
+O00150,C0101,S03,2025-08-02,Online,Returned,UPI
+O00151,C0088,S03,2025-07-10,Partner,Delivered,Credit Card
+O00152,C0031,S05,2025-02-02,Partner,Returned,Debit Card
+O00153,C0077,S04,2024-11-30,Online,Delivered,Cash
+O00154,C0010,S01,2024-10-01,Online,Delivered,Credit Card
+O00155,C0024,S04,2025-04-04,Partner,Delivered,Cash
+O00156,C0071,S01,2025-09-03,Partner,Cancelled,Cash
+O00157,C0100,S01,2025-07-26,Online,Delivered,Credit Card
+O00158,C0039,S04,2024-03-19,Retail Store,Delivered,Credit Card
+O00159,C0043,S04,2025-10-28,Partner,Delivered,Debit Card
+O00160,C0095,S06,2025-10-10,Retail Store,Processing,Credit Card
+O00161,C0024,S06,2025-07-17,Online,Processing,Cash
+O00162,C0064,S02,2025-10-10,Retail Store,Delivered,Credit Card
+O00163,C0102,S03,2025-12-19,Partner,Delivered,UPI
+O00164,C0083,S05,2024-02-15,Partner,Processing,Cash
+O00165,C0075,S06,2025-08-12,Online,Delivered,Cash
+O00166,C0040,S03,2025-04-11,Online,Delivered,Debit Card
+O00167,C0083,S01,2025-11-24,Online,Returned,Credit Card
+O00168,C0030,S07,2025-02-18,Partner,Delivered,Cash
+O00169,C0097,S06,2024-03-05,Partner,Delivered,Net Banking
+O00170,C0086,S07,2025-05-16,Partner,Processing,Debit Card
+O00171,C0016,S02,2024-11-08,Online,Delivered,Credit Card
+O00172,C0063,S03,2024-05-23,Online,Delivered,Cash
+O00173,C0018,S02,2025-01-28,Partner,Delivered,Cash
+O00174,C0036,S02,2025-07-04,Retail Store,Delivered,Cash
+O00175,C0055,S01,2025-10-31,Online,Delivered,UPI
+O00176,C0055,S02,2025-09-22,Online,Cancelled,Credit Card
+O00177,C0077,S05,2024-06-21,Retail Store,Processing,Debit Card
+O00178,C0017,S06,2024-05-15,Online,Delivered,Debit Card
+O00179,C0058,S01,2025-10-10,Online,Delivered,Debit Card
+O00180,C0102,S05,2025-02-11,Online,Processing,Credit Card
+O00181,C0013,S06,2025-04-15,Online,Delivered,Credit Card
+O00182,C0011,S03,2025-11-11,Partner,Delivered,Cash
+O00183,C0017,S05,2024-08-19,Partner,Delivered,UPI
+O00184,C0089,S02,2025-05-04,Online,Delivered,UPI
+O00185,C0113,S03,2024-05-20,Retail Store,Delivered,Credit Card
+O00186,C0022,S04,2024-12-25,Partner,Delivered,Credit Card
+O00187,C0036,S06,2024-03-27,Online,Delivered,Net Banking
+O00188,C0083,S01,2024-09-02,Retail Store,Delivered,Credit Card
+O00189,C0023,S07,2025-04-27,Online,Delivered,UPI
+O00190,C0119,S01,2025-02-11,Partner,Delivered,Net Banking
+O00191,C0118,S02,2024-06-08,Partner,Delivered,Net Banking
+O00192,C0109,S02,2024-02-29,Online,Delivered,Cash
+O00193,C0008,S03,2025-11-13,Partner,Delivered,Credit Card
+O00194,C0002,S02,2025-05-23,Retail Store,Delivered,Debit Card
+O00195,C0043,S07,2025-03-15,Retail Store,Delivered,Debit Card
+O00196,C0047,S01,2025-05-26,Partner,Delivered,Credit Card
+O00197,C0110,S07,2024-01-13,Online,Delivered,Debit Card
+O00198,C0074,S03,2024-05-02,Partner,Delivered,UPI
+O00199,C0111,S03,2024-11-14,Retail Store,Delivered,Cash
+O00200,C0073,S07,2024-11-07,Partner,Delivered,Cash
+O00201,C0030,S05,2024-12-20,Partner,Cancelled,UPI
+O00202,C0063,S01,2024-05-25,Partner,Delivered,UPI
+O00203,C0011,S05,2024-04-07,Partner,Delivered,Cash
+O00204,C0017,S02,2024-10-25,Retail Store,Cancelled,Cash
+O00205,C0020,S01,2024-06-17,Retail Store,Delivered,Cash
+O00206,C0058,S03,2025-04-19,Retail Store,Cancelled,UPI
+O00207,C0012,S06,2024-09-11,Retail Store,Delivered,UPI
+O00208,C0060,S01,2024-05-23,Online,Delivered,Credit Card
+O00209,C0034,S07,2024-03-17,Online,Processing,Credit Card
+O00210,C0004,S04,2025-11-30,Retail Store,Delivered,Credit Card
+O00211,C0080,S05,2024-09-08,Partner,Delivered,Cash
+O00212,C0101,S06,2025-01-02,Retail Store,Delivered,Cash
+O00213,C0004,S07,2024-10-14,Online,Cancelled,Cash
+O00214,C0074,S07,2025-02-01,Retail Store,Returned,Credit Card
+O00215,C0091,S06,2024-12-26,Partner,Delivered,Net Banking
+O00216,C0012,S01,2024-08-26,Partner,Delivered,Net Banking
+O00217,C0091,S02,2024-04-23,Partner,Returned,UPI
+O00218,C0056,S07,2025-10-16,Retail Store,Delivered,Credit Card
+O00219,C0094,S01,2025-12-19,Partner,Delivered,Net Banking
+O00220,C0118,S07,2025-09-18,Online,Delivered,UPI
+O00221,C0002,S03,2024-08-02,Online,Delivered,Debit Card
+O00222,C0064,S04,2024-12-25,Partner,Delivered,Cash
+O00223,C0041,S03,2024-04-17,Online,Delivered,Cash
+O00224,C0115,S04,2025-12-22,Online,Delivered,Credit Card
+O00225,C0037,S03,2024-08-31,Online,Delivered,Net Banking
+O00226,C0027,S02,2025-10-15,Retail Store,Processing,Cash
+O00227,C0063,S06,2024-09-28,Online,Delivered,Cash
+O00228,C0034,S04,2025-04-21,Retail Store,Delivered,Debit Card
+O00229,C0086,S03,2025-07-08,Retail Store,Processing,Net Banking
+O00230,C0088,S07,2025-05-01,Partner,Returned,Cash
+O00231,C0080,S02,2024-05-03,Retail Store,Delivered,Credit Card
+O00232,C0056,S02,2025-10-04,Online,Cancelled,Debit Card
+O00233,C0059,S07,2024-01-13,Partner,Delivered,Net Banking
+O00234,C0113,S03,2025-02-24,Retail Store,Delivered,Cash
+O00235,C0096,S04,2024-10-02,Retail Store,Delivered,Debit Card
+O00236,C0035,S06,2025-03-02,Partner,Delivered,Credit Card
+O00237,C0065,S04,2024-05-18,Partner,Returned,UPI
+O00238,C0007,S03,2025-12-22,Online,Delivered,Cash
+O00239,C0021,S07,2024-09-21,Partner,Cancelled,UPI
+O00240,C0027,S03,2025-10-29,Retail Store,Delivered,UPI
+O00241,C0033,S02,2025-04-22,Retail Store,Delivered,Net Banking
+O00242,C0044,S03,2025-10-17,Retail Store,Returned,Debit Card
+O00243,C0018,S06,2024-01-27,Partner,Delivered,Debit Card
+O00244,C0092,S02,2025-12-03,Partner,Delivered,Cash
+O00245,C0095,S03,2025-07-26,Online,Returned,Debit Card
+O00246,C0096,S07,2024-11-10,Retail Store,Cancelled,Debit Card
+O00247,C0080,S01,2025-04-28,Online,Delivered,Cash
+O00248,C0019,S03,2024-07-03,Online,Delivered,Credit Card
+O00249,C0017,S05,2025-03-20,Partner,Delivered,Cash
+O00250,C0087,S01,2025-10-03,Partner,Delivered,Debit Card
+O00251,C0039,S03,2025-04-11,Partner,Delivered,Net Banking
+O00252,C0030,S02,2024-05-14,Online,Delivered,Net Banking
+O00253,C0033,S07,2025-07-01,Partner,Delivered,UPI
+O00254,C0015,S04,2025-03-30,Retail Store,Delivered,Debit Card
+O00255,C0066,S06,2025-09-24,Online,Delivered,UPI
+O00256,C0064,S02,2025-12-05,Retail Store,Delivered,UPI
+O00257,C0086,S04,2024-06-01,Online,Delivered,UPI
+O00258,C0038,S03,2025-04-20,Online,Delivered,Credit Card
+O00259,C0041,S04,2024-04-28,Online,Cancelled,UPI
+O00260,C0046,S04,2025-09-28,Retail Store,Returned,UPI
+O00261,C0109,S04,2025-03-07,Partner,Returned,Credit Card
+O00262,C0014,S04,2025-08-27,Retail Store,Cancelled,Cash
+O00263,C0118,S04,2024-04-25,Retail Store,Delivered,UPI
+O00264,C0067,S06,2025-12-18,Partner,Delivered,Credit Card
+O00265,C0010,S07,2025-05-18,Retail Store,Delivered,Debit Card
+O00266,C0083,S04,2025-02-16,Online,Delivered,Cash
+O00267,C0071,S01,2024-04-03,Partner,Processing,Debit Card
+O00268,C0043,S05,2025-09-26,Partner,Delivered,Debit Card
+O00269,C0014,S01,2024-06-17,Retail Store,Delivered,Cash
+O00270,C0025,S01,2025-02-06,Online,Delivered,Credit Card
+O00271,C0001,S05,2024-02-19,Partner,Returned,Net Banking
+O00272,C0054,S05,2025-12-10,Online,Delivered,Debit Card
+O00273,C0071,S07,2024-11-17,Partner,Delivered,Net Banking
+O00274,C0017,S06,2025-10-27,Online,Delivered,Debit Card
+O00275,C0075,S05,2025-11-14,Partner,Delivered,Net Banking
+O00276,C0008,S02,2024-09-30,Online,Processing,Debit Card
+O00277,C0105,S04,2024-04-14,Partner,Returned,Net Banking
+O00278,C0086,S01,2025-01-25,Retail Store,Delivered,Debit Card
+O00279,C0080,S07,2025-03-29,Online,Returned,Debit Card
+O00280,C0023,S06,2025-06-10,Online,Delivered,Cash
+O00281,C0091,S02,2024-02-10,Online,Returned,Net Banking
+O00282,C0071,S03,2024-03-15,Partner,Delivered,Credit Card
+O00283,C0069,S04,2024-04-04,Retail Store,Delivered,Credit Card
+O00284,C0002,S01,2025-11-15,Retail Store,Delivered,Net Banking
+O00285,C0070,S06,2024-10-16,Online,Returned,Debit Card
+O00286,C0081,S01,2024-08-03,Partner,Delivered,Credit Card
+O00287,C0010,S01,2024-07-01,Retail Store,Delivered,Net Banking
+O00288,C0041,S01,2025-02-02,Partner,Delivered,UPI
+O00289,C0119,S05,2024-04-18,Retail Store,Cancelled,Debit Card
+O00290,C0051,S07,2025-11-07,Online,Delivered,Net Banking
+O00291,C0087,S07,2025-10-25,Retail Store,Processing,UPI
+O00292,C0011,S03,2024-08-03,Partner,Delivered,Debit Card
+O00293,C0079,S07,2024-09-15,Online,Delivered,Net Banking
+O00294,C0071,S01,2024-10-24,Partner,Delivered,UPI
+O00295,C0037,S05,2024-03-12,Online,Delivered,Cash
+O00296,C0032,S07,2024-08-14,Partner,Delivered,Cash
+O00297,C0063,S05,2024-04-21,Online,Delivered,UPI
+O00298,C0081,S01,2025-08-18,Partner,Delivered,Net Banking
+O00299,C0084,S07,2024-06-01,Retail Store,Delivered,Net Banking
+O00300,C0085,S02,2025-09-20,Partner,Delivered,Net Banking
+O00301,C0006,S02,2025-05-14,Online,Delivered,Debit Card
+O00302,C0118,S04,2024-02-17,Online,Processing,Debit Card
+O00303,C0034,S05,2025-07-11,Partner,Delivered,Cash
+O00304,C0063,S07,2025-05-08,Partner,Delivered,Credit Card
+O00305,C0105,S01,2025-11-07,Online,Delivered,Debit Card
+O00306,C0027,S05,2024-06-14,Partner,Cancelled,UPI
+O00307,C0066,S01,2025-08-09,Online,Delivered,Debit Card
+O00308,C0028,S04,2025-09-13,Retail Store,Returned,Credit Card
+O00309,C0066,S03,2024-06-20,Partner,Delivered,Cash
+O00310,C0017,S01,2024-01-17,Online,Delivered,Net Banking
+O00311,C0085,S02,2025-09-09,Partner,Cancelled,Cash
+O00312,C0033,S04,2024-08-26,Online,Delivered,Net Banking
+O00313,C0103,S03,2025-02-22,Retail Store,Delivered,Cash
+O00314,C0071,S07,2025-07-24,Retail Store,Delivered,Net Banking
+O00315,C0021,S01,2024-08-07,Partner,Delivered,Debit Card
+O00316,C0001,S07,2024-04-03,Online,Delivered,Net Banking
+O00317,C0077,S01,2024-06-28,Partner,Delivered,UPI
+O00318,C0067,S06,2024-08-25,Partner,Delivered,UPI
+O00319,C0076,S02,2025-06-14,Online,Delivered,UPI
+O00320,C0107,S05,2025-08-19,Retail Store,Delivered,Debit Card
+O00321,C0053,S05,2024-04-19,Partner,Delivered,Debit Card
+O00322,C0062,S07,2024-09-06,Retail Store,Processing,Cash
+O00323,C0069,S01,2025-12-18,Retail Store,Delivered,UPI
+O00324,C0088,S02,2025-05-25,Partner,Delivered,Credit Card
+O00325,C0118,S01,2025-11-23,Partner,Delivered,UPI
+O00326,C0041,S04,2025-08-11,Retail Store,Delivered,Net Banking
+O00327,C0005,S05,2024-12-21,Retail Store,Returned,Credit Card
+O00328,C0079,S07,2024-09-22,Online,Delivered,Credit Card
+O00329,C0090,S07,2025-01-16,Retail Store,Cancelled,Debit Card
+O00330,C0019,S07,2024-06-02,Retail Store,Cancelled,Credit Card
+O00331,C0007,S04,2024-04-11,Partner,Delivered,Credit Card
+O00332,C0120,S07,2024-09-20,Retail Store,Delivered,UPI
+O00333,C0066,S04,2025-04-02,Online,Delivered,Debit Card
+O00334,C0041,S03,2025-10-30,Retail Store,Delivered,Net Banking
+O00335,C0033,S06,2025-12-18,Partner,Delivered,Credit Card
+O00336,C0080,S02,2024-03-27,Partner,Returned,Cash
+O00337,C0108,S02,2024-01-30,Online,Delivered,Debit Card
+O00338,C0068,S06,2025-10-16,Partner,Delivered,Debit Card
+O00339,C0067,S07,2024-05-19,Retail Store,Delivered,Net Banking
+O00340,C0002,S07,2025-03-16,Retail Store,Delivered,UPI
+O00341,C0029,S03,2024-03-22,Retail Store,Delivered,Net Banking
+O00342,C0015,S06,2025-04-11,Partner,Delivered,Net Banking
+O00343,C0092,S04,2024-01-09,Online,Delivered,UPI
+O00344,C0035,S07,2025-02-05,Online,Delivered,Credit Card
+O00345,C0099,S04,2024-09-10,Partner,Processing,Credit Card
+O00346,C0016,S03,2025-05-07,Partner,Delivered,Debit Card
+O00347,C0082,S04,2024-11-28,Online,Delivered,Debit Card
+O00348,C0006,S05,2025-12-08,Retail Store,Delivered,Credit Card
+O00349,C0046,S06,2024-06-06,Partner,Delivered,UPI
+O00350,C0094,S02,2024-01-22,Partner,Delivered,Credit Card
+O00351,C0073,S02,2025-07-10,Retail Store,Delivered,Cash
+O00352,C0047,S04,2024-01-01,Partner,Delivered,Credit Card
+O00353,C0042,S06,2024-03-05,Partner,Processing,Cash
+O00354,C0042,S04,2025-10-18,Retail Store,Delivered,Net Banking
+O00355,C0112,S01,2024-07-25,Online,Delivered,UPI
+O00356,C0080,S06,2025-08-27,Retail Store,Delivered,Credit Card
+O00357,C0063,S07,2024-03-22,Retail Store,Cancelled,UPI
+O00358,C0010,S07,2024-11-07,Online,Returned,Net Banking
+O00359,C0050,S02,2024-07-16,Partner,Delivered,Net Banking
+O00360,C0087,S04,2025-12-20,Partner,Delivered,UPI
+O00361,C0021,S05,2025-09-06,Retail Store,Returned,Debit Card
+O00362,C0028,S04,2025-07-17,Partner,Delivered,Cash
+O00363,C0029,S02,2024-11-18,Online,Delivered,Debit Card
+O00364,C0034,S03,2025-08-19,Online,Delivered,Debit Card
+O00365,C0094,S01,2024-11-28,Retail Store,Delivered,Net Banking
+O00366,C0104,S05,2025-01-25,Online,Cancelled,Debit Card
+O00367,C0068,S01,2024-11-22,Partner,Delivered,Debit Card
+O00368,C0074,S05,2024-04-02,Online,Delivered,Cash
+O00369,C0007,S05,2025-02-12,Retail Store,Delivered,Net Banking
+O00370,C0068,S02,2024-09-05,Online,Delivered,Cash
+O00371,C0045,S05,2025-11-02,Online,Delivered,Credit Card
+O00372,C0097,S06,2024-03-28,Online,Delivered,Credit Card
+O00373,C0061,S01,2024-12-05,Online,Delivered,Credit Card
+O00374,C0094,S02,2025-12-12,Partner,Delivered,Cash
+O00375,C0037,S02,2025-12-14,Partner,Delivered,Cash
+O00376,C0035,S06,2025-11-06,Retail Store,Returned,UPI
+O00377,C0012,S02,2024-07-22,Partner,Processing,Net Banking
+O00378,C0040,S03,2025-05-16,Retail Store,Delivered,UPI
+O00379,C0033,S04,2024-01-31,Partner,Returned,Credit Card
+O00380,C0049,S05,2025-11-25,Partner,Returned,Credit Card
+O00381,C0018,S05,2025-07-08,Partner,Cancelled,Credit Card
+O00382,C0069,S06,2024-05-01,Online,Delivered,Credit Card
+O00383,C0039,S04,2025-10-14,Partner,Delivered,Credit Card
+O00384,C0098,S05,2025-09-23,Retail Store,Delivered,Net Banking
+O00385,C0089,S07,2025-05-03,Online,Delivered,Net Banking
+O00386,C0119,S03,2025-02-26,Online,Delivered,Credit Card
+O00387,C0114,S02,2025-03-13,Retail Store,Delivered,Net Banking
+O00388,C0113,S02,2025-06-15,Partner,Delivered,UPI
+O00389,C0079,S01,2025-12-07,Partner,Returned,Cash
+O00390,C0004,S02,2025-04-09,Partner,Returned,Credit Card
+O00391,C0091,S04,2025-06-07,Partner,Returned,Cash
+O00392,C0099,S04,2024-10-22,Partner,Delivered,Credit Card
+O00393,C0110,S04,2025-07-10,Online,Delivered,Cash
+O00394,C0057,S01,2025-09-07,Partner,Delivered,Net Banking
+O00395,C0110,S01,2025-11-14,Partner,Cancelled,Debit Card
+O00396,C0089,S06,2025-09-01,Partner,Cancelled,Credit Card
+O00397,C0061,S02,2024-05-04,Partner,Cancelled,Debit Card
+O00398,C0093,S06,2025-09-11,Partner,Delivered,Net Banking
+O00399,C0081,S04,2025-05-19,Online,Returned,Credit Card
+O00400,C0054,S04,2024-02-16,Retail Store,Delivered,Credit Card
+O00401,C0102,S01,2024-11-11,Retail Store,Delivered,Debit Card
+O00402,C0051,S06,2025-08-05,Partner,Processing,Credit Card
+O00403,C0083,S02,2025-05-08,Online,Delivered,Net Banking
+O00404,C0003,S02,2025-08-14,Partner,Delivered,Debit Card
+O00405,C0044,S04,2025-10-03,Partner,Cancelled,Net Banking
+O00406,C0048,S04,2024-11-05,Online,Delivered,Credit Card
+O00407,C0117,S01,2025-03-30,Partner,Delivered,Cash
+O00408,C0019,S07,2024-04-10,Partner,Delivered,Credit Card
+O00409,C0040,S01,2025-12-04,Partner,Returned,Debit Card
+O00410,C0036,S05,2024-11-22,Retail Store,Delivered,Debit Card
+O00411,C0066,S01,2024-07-30,Partner,Delivered,Debit Card
+O00412,C0070,S04,2024-02-21,Online,Delivered,UPI
+O00413,C0055,S04,2024-07-02,Partner,Delivered,Net Banking
+O00414,C0059,S03,2025-12-01,Partner,Delivered,Cash
+O00415,C0009,S04,2024-04-25,Retail Store,Delivered,Credit Card
+O00416,C0072,S06,2024-03-13,Retail Store,Delivered,Cash
+O00417,C0101,S04,2025-08-03,Retail Store,Delivered,Credit Card
+O00418,C0060,S03,2025-07-22,Online,Cancelled,Credit Card
+O00419,C0085,S01,2024-04-02,Online,Cancelled,Net Banking
+O00420,C0069,S03,2025-02-03,Partner,Delivered,Credit Card
+O00421,C0118,S03,2024-04-01,Partner,Delivered,Net Banking
+O00422,C0031,S04,2025-12-20,Partner,Delivered,Debit Card
+O00423,C0108,S03,2025-03-03,Online,Delivered,Credit Card
+O00424,C0114,S04,2025-11-04,Retail Store,Processing,Credit Card
+O00425,C0115,S07,2025-12-13,Partner,Returned,Net Banking
+O00426,C0046,S02,2024-07-09,Retail Store,Delivered,Net Banking
+O00427,C0075,S04,2025-12-08,Online,Delivered,Net Banking
+O00428,C0095,S06,2025-11-15,Online,Delivered,Net Banking
+O00429,C0094,S03,2025-03-07,Retail Store,Processing,Debit Card
+O00430,C0022,S05,2024-02-22,Partner,Processing,Net Banking
+O00431,C0017,S05,2024-03-19,Retail Store,Delivered,Net Banking
+O00432,C0104,S02,2024-09-24,Partner,Delivered,Credit Card
+O00433,C0077,S07,2024-06-06,Retail Store,Delivered,Cash
+O00434,C0022,S04,2025-02-12,Retail Store,Delivered,Net Banking
+O00435,C0112,S04,2024-01-13,Retail Store,Returned,Cash
+O00436,C0035,S07,2024-04-10,Retail Store,Delivered,Cash
+O00437,C0002,S04,2024-04-10,Partner,Delivered,Cash
+O00438,C0085,S07,2024-08-10,Partner,Delivered,UPI
+O00439,C0098,S06,2025-08-02,Online,Returned,Credit Card
+O00440,C0021,S07,2024-03-16,Retail Store,Delivered,Cash
+O00441,C0063,S01,2024-05-27,Partner,Delivered,Credit Card
+O00442,C0005,S01,2024-03-13,Partner,Delivered,Cash
+O00443,C0082,S01,2024-02-08,Partner,Delivered,Credit Card
+O00444,C0100,S07,2024-03-12,Partner,Delivered,Cash
+O00445,C0110,S03,2024-03-23,Retail Store,Delivered,Debit Card
+O00446,C0090,S04,2024-04-19,Partner,Delivered,Cash
+O00447,C0005,S02,2024-01-26,Partner,Processing,Credit Card
+O00448,C0101,S06,2024-02-13,Retail Store,Delivered,Net Banking
+O00449,C0006,S02,2025-12-19,Partner,Delivered,Credit Card
+O00450,C0079,S02,2025-08-28,Online,Cancelled,UPI
+O00451,C0029,S01,2024-07-26,Retail Store,Delivered,Cash
+O00452,C0043,S01,2024-05-03,Retail Store,Delivered,Cash
+O00453,C0006,S02,2024-04-12,Partner,Delivered,Credit Card
+O00454,C0001,S02,2024-04-01,Partner,Delivered,Debit Card
+O00455,C0005,S05,2024-07-03,Partner,Delivered,UPI
+O00456,C0080,S03,2025-07-06,Partner,Delivered,Credit Card
+O00457,C0119,S01,2024-02-25,Partner,Delivered,Credit Card
+O00458,C0066,S01,2024-03-13,Online,Delivered,Net Banking
+O00459,C0031,S06,2025-02-26,Online,Delivered,Credit Card
+O00460,C0007,S04,2024-05-28,Online,Returned,Cash
+O00461,C0046,S03,2024-07-26,Retail Store,Delivered,Net Banking
+O00462,C0110,S04,2025-04-14,Retail Store,Delivered,Debit Card
+O00463,C0110,S02,2024-03-29,Retail Store,Cancelled,Cash
+O00464,C0112,S02,2024-09-10,Retail Store,Delivered,Credit Card
+O00465,C0099,S05,2024-02-04,Retail Store,Delivered,Cash
+O00466,C0011,S05,2024-01-13,Partner,Delivered,Credit Card
+O00467,C0086,S03,2024-06-14,Partner,Delivered,Net Banking
+O00468,C0112,S06,2025-02-19,Online,Cancelled,Debit Card
+O00469,C0101,S06,2024-03-23,Partner,Returned,UPI
+O00470,C0023,S06,2025-07-26,Partner,Delivered,Credit Card
+O00471,C0097,S05,2025-12-20,Online,Delivered,Credit Card
+O00472,C0058,S04,2025-05-28,Partner,Cancelled,Cash
+O00473,C0115,S02,2024-10-22,Online,Delivered,Debit Card
+O00474,C0112,S02,2025-06-17,Partner,Delivered,Cash
+O00475,C0025,S01,2024-01-23,Online,Cancelled,Net Banking
+O00476,C0059,S03,2025-08-03,Online,Returned,Debit Card
+O00477,C0019,S03,2024-10-18,Retail Store,Processing,Net Banking
+O00478,C0031,S01,2024-02-12,Retail Store,Delivered,Cash
+O00479,C0048,S04,2025-07-06,Online,Delivered,UPI
+O00480,C0059,S03,2024-06-08,Online,Processing,Net Banking
+O00481,C0015,S06,2025-05-05,Online,Delivered,Net Banking
+O00482,C0080,S07,2024-08-13,Retail Store,Delivered,Debit Card
+O00483,C0029,S07,2024-10-11,Online,Delivered,Net Banking
+O00484,C0092,S07,2025-03-13,Retail Store,Delivered,UPI
+O00485,C0054,S07,2025-03-29,Retail Store,Delivered,Cash
+O00486,C0097,S04,2024-03-31,Online,Delivered,Debit Card
+O00487,C0107,S05,2024-11-07,Retail Store,Delivered,Cash
+O00488,C0107,S06,2025-04-28,Online,Delivered,Debit Card
+O00489,C0073,S04,2024-09-21,Partner,Delivered,UPI
+O00490,C0060,S06,2024-05-18,Retail Store,Delivered,Debit Card
+O00491,C0099,S06,2024-07-06,Online,Delivered,Credit Card
+O00492,C0018,S05,2024-10-15,Retail Store,Delivered,Cash
+O00493,C0089,S07,2025-06-22,Partner,Delivered,UPI
+O00494,C0114,S05,2025-06-19,Retail Store,Delivered,Debit Card
+O00495,C0110,S06,2024-05-25,Partner,Delivered,Credit Card
+O00496,C0100,S04,2025-03-17,Online,Delivered,UPI
+O00497,C0006,S01,2024-11-04,Partner,Delivered,UPI
+O00498,C0024,S06,2024-12-25,Online,Delivered,Debit Card
+O00499,C0098,S01,2025-06-25,Online,Delivered,Debit Card
+O00500,C0109,S06,2025-05-01,Retail Store,Delivered,Credit Card
+O00501,C0060,S01,2025-06-16,Online,Delivered,Debit Card
+O00502,C0077,S06,2024-11-15,Partner,Processing,Cash
+O00503,C0115,S07,2025-05-02,Partner,Delivered,UPI
+O00504,C0047,S02,2024-12-12,Online,Delivered,Cash
+O00505,C0064,S03,2025-12-31,Partner,Delivered,Cash
+O00506,C0016,S03,2025-05-16,Retail Store,Delivered,Credit Card
+O00507,C0064,S06,2024-01-28,Online,Delivered,Debit Card
+O00508,C0097,S05,2025-05-19,Retail Store,Delivered,Cash
+O00509,C0041,S07,2025-01-20,Retail Store,Delivered,UPI
+O00510,C0018,S03,2025-02-02,Retail Store,Delivered,Net Banking
+O00511,C0076,S04,2025-09-23,Partner,Delivered,Debit Card
+O00512,C0098,S06,2024-12-15,Retail Store,Delivered,Debit Card
+O00513,C0117,S06,2024-03-08,Retail Store,Delivered,Credit Card
+O00514,C0059,S06,2025-03-08,Partner,Delivered,Cash
+O00515,C0013,S07,2025-05-15,Online,Delivered,Credit Card
+O00516,C0026,S04,2025-10-12,Online,Cancelled,Net Banking
+O00517,C0103,S02,2025-10-01,Partner,Processing,Net Banking
+O00518,C0073,S07,2025-06-27,Retail Store,Delivered,Debit Card
+O00519,C0056,S06,2025-07-06,Retail Store,Delivered,Cash
+O00520,C0064,S02,2025-11-07,Partner,Returned,Debit Card
+O00521,C0041,S07,2024-03-06,Partner,Delivered,Cash
+O00522,C0004,S02,2024-11-13,Retail Store,Delivered,Cash
+O00523,C0110,S01,2025-05-12,Online,Delivered,UPI
+O00524,C0074,S06,2025-05-27,Online,Delivered,Net Banking
+O00525,C0028,S02,2024-04-19,Online,Delivered,Debit Card
+O00526,C0088,S02,2024-10-11,Online,Delivered,Debit Card
+O00527,C0082,S06,2025-01-06,Partner,Delivered,Credit Card
+O00528,C0041,S07,2025-10-21,Retail Store,Cancelled,Debit Card
+O00529,C0053,S07,2024-12-06,Partner,Delivered,UPI
+O00530,C0094,S07,2025-07-14,Partner,Delivered,UPI
+O00531,C0018,S01,2025-02-14,Online,Delivered,Debit Card
+O00532,C0067,S06,2025-10-26,Online,Cancelled,Cash
+O00533,C0011,S04,2025-01-11,Online,Delivered,Cash
+O00534,C0026,S03,2025-12-19,Online,Delivered,Net Banking
+O00535,C0106,S06,2025-05-21,Online,Delivered,Credit Card
+O00536,C0056,S07,2024-07-30,Partner,Delivered,Debit Card
+O00537,C0034,S02,2025-09-24,Retail Store,Returned,Debit Card
+O00538,C0077,S03,2024-03-15,Online,Delivered,UPI
+O00539,C0039,S04,2025-11-18,Retail Store,Delivered,Net Banking
+O00540,C0065,S04,2024-12-13,Retail Store,Delivered,Debit Card
+O00541,C0116,S03,2025-09-19,Retail Store,Delivered,Cash
+O00542,C0025,S02,2024-02-25,Online,Delivered,Cash
+O00543,C0072,S04,2025-04-13,Retail Store,Delivered,Credit Card
+O00544,C0112,S03,2024-07-03,Online,Delivered,Debit Card
+O00545,C0032,S07,2025-05-25,Partner,Delivered,Debit Card
+O00546,C0048,S05,2024-04-18,Retail Store,Delivered,UPI
+O00547,C0094,S07,2025-08-05,Online,Delivered,UPI
+O00548,C0033,S02,2024-09-02,Retail Store,Delivered,Credit Card
+O00549,C0063,S07,2025-03-18,Partner,Cancelled,Debit Card
+O00550,C0058,S04,2025-05-02,Retail Store,Delivered,Cash
+O00551,C0024,S04,2025-10-07,Retail Store,Delivered,Net Banking
+O00552,C0060,S04,2024-03-22,Retail Store,Delivered,Credit Card
+O00553,C0066,S01,2025-06-06,Retail Store,Delivered,Cash
+O00554,C0101,S02,2025-02-06,Online,Delivered,Debit Card
+O00555,C0096,S05,2024-09-22,Partner,Delivered,Net Banking
+O00556,C0002,S02,2025-11-02,Retail Store,Delivered,Cash
+O00557,C0105,S01,2025-12-13,Online,Cancelled,Credit Card
+O00558,C0015,S02,2024-06-05,Partner,Delivered,Cash
+O00559,C0109,S06,2025-03-18,Retail Store,Cancelled,Net Banking
+O00560,C0008,S05,2024-01-20,Retail Store,Delivered,Net Banking
+O00561,C0015,S04,2025-09-29,Partner,Delivered,Cash
+O00562,C0025,S04,2024-12-18,Retail Store,Delivered,Credit Card
+O00563,C0080,S02,2024-10-16,Partner,Delivered,Cash
+O00564,C0064,S03,2024-08-28,Online,Delivered,UPI
+O00565,C0056,S01,2025-09-24,Online,Delivered,Credit Card
+O00566,C0103,S04,2024-04-23,Online,Cancelled,Net Banking
+O00567,C0014,S02,2025-10-07,Online,Returned,Debit Card
+O00568,C0083,S03,2024-12-08,Online,Delivered,Credit Card
+O00569,C0097,S04,2025-01-04,Partner,Delivered,Credit Card
+O00570,C0092,S07,2025-06-13,Online,Delivered,Debit Card
+O00571,C0052,S06,2025-12-18,Partner,Returned,Debit Card
+O00572,C0101,S05,2025-10-29,Retail Store,Delivered,Cash
+O00573,C0093,S06,2024-05-09,Partner,Processing,Debit Card
+O00574,C0097,S06,2024-06-12,Online,Delivered,Net Banking
+O00575,C0081,S05,2024-12-28,Online,Delivered,UPI
+O00576,C0045,S03,2024-10-18,Partner,Cancelled,Net Banking
+O00577,C0067,S05,2024-07-16,Retail Store,Delivered,Credit Card
+O00578,C0068,S04,2025-08-25,Partner,Delivered,Cash
+O00579,C0063,S06,2025-04-13,Online,Processing,Net Banking
+O00580,C0005,S06,2024-06-09,Partner,Delivered,UPI
+O00581,C0038,S04,2024-01-29,Online,Delivered,Net Banking
+O00582,C0112,S01,2025-03-03,Retail Store,Delivered,Net Banking
+O00583,C0042,S01,2025-10-01,Partner,Delivered,Cash
+O00584,C0036,S06,2024-03-31,Online,Delivered,Net Banking
+O00585,C0073,S05,2024-07-12,Retail Store,Delivered,UPI
+O00586,C0036,S07,2024-07-29,Online,Cancelled,Net Banking
+O00587,C0054,S01,2025-06-24,Retail Store,Delivered,UPI
+O00588,C0037,S02,2024-07-06,Retail Store,Delivered,Credit Card
+O00589,C0013,S03,2024-05-25,Retail Store,Returned,Debit Card
+O00590,C0035,S01,2024-11-21,Retail Store,Delivered,UPI
+O00591,C0084,S07,2024-05-08,Retail Store,Delivered,Cash
+O00592,C0048,S05,2024-06-21,Online,Delivered,Cash
+O00593,C0108,S06,2024-08-05,Partner,Cancelled,Debit Card
+O00594,C0009,S03,2024-04-01,Retail Store,Delivered,Credit Card
+O00595,C0058,S03,2024-09-08,Partner,Processing,Debit Card
+O00596,C0119,S01,2025-09-15,Retail Store,Delivered,UPI
+O00597,C0011,S07,2025-10-26,Partner,Delivered,UPI
+O00598,C0002,S02,2024-01-21,Retail Store,Delivered,Debit Card
+O00599,C0064,S03,2024-02-07,Retail Store,Delivered,Net Banking
+O00600,C0073,S05,2025-05-20,Online,Delivered,Net Banking
+O00601,C0120,S05,2024-08-21,Partner,Delivered,Debit Card
+O00602,C0001,S04,2025-10-18,Partner,Returned,UPI
+O00603,C0098,S01,2024-08-17,Online,Delivered,Cash
+O00604,C0026,S02,2024-12-03,Retail Store,Delivered,UPI
+O00605,C0076,S07,2025-10-03,Retail Store,Cancelled,Credit Card
+O00606,C0107,S01,2024-12-07,Partner,Cancelled,UPI
+O00607,C0118,S07,2025-03-28,Online,Delivered,Cash
+O00608,C0007,S03,2025-01-25,Retail Store,Delivered,Cash
+O00609,C0080,S01,2024-12-13,Partner,Returned,UPI
+O00610,C0116,S05,2024-05-09,Partner,Delivered,Debit Card
+O00611,C0066,S06,2025-01-01,Retail Store,Delivered,Net Banking
+O00612,C0002,S05,2025-08-23,Partner,Delivered,UPI
+O00613,C0026,S06,2024-07-25,Online,Delivered,Cash
+O00614,C0064,S02,2024-01-04,Partner,Delivered,Credit Card
+O00615,C0046,S01,2025-07-22,Online,Delivered,Cash
+O00616,C0023,S02,2024-09-25,Partner,Delivered,Net Banking
+O00617,C0003,S07,2025-11-24,Online,Delivered,UPI
+O00618,C0113,S04,2025-12-29,Online,Delivered,Credit Card
+O00619,C0055,S06,2024-09-07,Online,Delivered,Net Banking
+O00620,C0081,S07,2024-10-13,Online,Cancelled,Net Banking
+O00621,C0023,S03,2025-12-30,Retail Store,Delivered,Cash
+O00622,C0051,S02,2024-11-09,Retail Store,Returned,Net Banking
+O00623,C0038,S04,2025-06-15,Retail Store,Delivered,UPI
+O00624,C0049,S01,2024-07-02,Retail Store,Delivered,UPI
+O00625,C0013,S01,2024-03-14,Retail Store,Delivered,Credit Card
+O00626,C0002,S07,2024-11-02,Retail Store,Cancelled,Cash
+O00627,C0067,S05,2025-07-19,Retail Store,Delivered,Cash
+O00628,C0004,S03,2024-05-22,Partner,Returned,Debit Card
+O00629,C0029,S04,2025-03-11,Partner,Delivered,Net Banking
+O00630,C0103,S05,2025-09-14,Partner,Returned,Cash
+O00631,C0014,S03,2025-08-06,Retail Store,Delivered,Debit Card
+O00632,C0071,S02,2024-02-02,Partner,Delivered,UPI
+O00633,C0038,S06,2025-06-20,Online,Delivered,Debit Card
+O00634,C0051,S02,2024-04-23,Online,Delivered,Cash
+O00635,C0112,S02,2024-11-13,Retail Store,Cancelled,Cash
+O00636,C0026,S01,2024-05-26,Retail Store,Delivered,Cash
+O00637,C0074,S01,2024-04-03,Retail Store,Delivered,Cash
+O00638,C0056,S04,2025-01-28,Partner,Delivered,Net Banking
+O00639,C0114,S07,2024-06-10,Retail Store,Returned,Net Banking
+O00640,C0065,S07,2024-11-29,Retail Store,Delivered,Debit Card
+O00641,C0089,S06,2025-04-17,Retail Store,Delivered,Cash
+O00642,C0118,S02,2024-11-30,Partner,Delivered,Cash
+O00643,C0013,S02,2024-10-28,Online,Delivered,Cash
+O00644,C0046,S02,2024-08-09,Partner,Delivered,Net Banking
+O00645,C0089,S03,2025-03-30,Online,Delivered,UPI
+O00646,C0088,S06,2024-03-05,Online,Processing,UPI
+O00647,C0042,S05,2025-10-03,Online,Delivered,Net Banking
+O00648,C0050,S02,2025-04-14,Online,Delivered,Debit Card
+O00649,C0069,S07,2025-08-05,Online,Delivered,UPI
+O00650,C0003,S05,2025-08-22,Retail Store,Delivered,Credit Card
+O00651,C0098,S01,2024-11-12,Online,Delivered,Credit Card
+O00652,C0064,S03,2024-07-25,Online,Delivered,UPI
+O00653,C0101,S07,2024-02-10,Partner,Cancelled,Cash
+O00654,C0117,S06,2024-09-11,Partner,Delivered,Credit Card
+O00655,C0017,S01,2024-06-26,Partner,Delivered,Credit Card
+O00656,C0093,S02,2024-09-07,Retail Store,Delivered,Credit Card
+O00657,C0049,S02,2025-04-27,Retail Store,Delivered,Net Banking
+O00658,C0023,S03,2025-01-24,Retail Store,Delivered,Debit Card
+O00659,C0111,S05,2025-01-18,Retail Store,Delivered,Cash
+O00660,C0025,S07,2025-03-22,Retail Store,Delivered,Debit Card
+O00661,C0091,S06,2024-01-29,Partner,Delivered,Credit Card
+O00662,C0099,S01,2025-10-21,Partner,Returned,Cash
+O00663,C0022,S07,2025-03-13,Retail Store,Delivered,Net Banking
+O00664,C0040,S01,2024-06-21,Retail Store,Delivered,UPI
+O00665,C0024,S05,2024-04-22,Retail Store,Delivered,Credit Card
+O00666,C0116,S07,2025-02-22,Retail Store,Delivered,Net Banking
+O00667,C0011,S04,2024-05-07,Retail Store,Delivered,UPI
+O00668,C0035,S07,2024-01-08,Partner,Delivered,UPI
+O00669,C0049,S05,2025-06-16,Retail Store,Returned,Cash
+O00670,C0079,S01,2024-12-30,Retail Store,Cancelled,UPI
+O00671,C0085,S02,2024-01-04,Partner,Processing,Debit Card
+O00672,C0042,S06,2025-03-30,Online,Delivered,Cash
+O00673,C0085,S07,2025-12-17,Online,Delivered,Debit Card
+O00674,C0064,S07,2024-03-30,Retail Store,Cancelled,Net Banking
+O00675,C0092,S01,2024-06-13,Retail Store,Returned,Debit Card
+O00676,C0082,S06,2025-05-18,Online,Cancelled,Debit Card
+O00677,C0104,S02,2024-08-16,Retail Store,Delivered,UPI
+O00678,C0076,S02,2024-04-28,Partner,Delivered,Debit Card
+O00679,C0078,S05,2024-08-15,Online,Delivered,Net Banking
+O00680,C0086,S07,2025-12-20,Online,Delivered,Debit Card
+O00681,C0081,S07,2024-08-08,Retail Store,Delivered,Cash
+O00682,C0027,S07,2024-08-18,Partner,Delivered,Credit Card
+O00683,C0051,S01,2025-06-24,Partner,Delivered,Credit Card
+O00684,C0115,S02,2024-08-02,Online,Cancelled,Credit Card
+O00685,C0087,S07,2024-05-31,Retail Store,Processing,Cash
+O00686,C0016,S05,2025-10-27,Retail Store,Delivered,Credit Card
+O00687,C0111,S07,2025-10-27,Retail Store,Delivered,Cash
+O00688,C0076,S05,2025-08-09,Retail Store,Delivered,UPI
+O00689,C0017,S01,2024-11-29,Online,Delivered,Net Banking
+O00690,C0063,S01,2025-06-15,Partner,Delivered,UPI
+O00691,C0058,S07,2024-11-17,Online,Delivered,Net Banking
+O00692,C0016,S05,2024-11-01,Retail Store,Processing,Credit Card
+O00693,C0117,S03,2025-09-12,Partner,Delivered,UPI
+O00694,C0019,S03,2024-08-08,Online,Delivered,Credit Card
+O00695,C0084,S02,2025-02-13,Retail Store,Delivered,Debit Card
+O00696,C0054,S07,2024-06-06,Retail Store,Processing,Cash
+O00697,C0043,S06,2024-04-01,Retail Store,Returned,Debit Card
+O00698,C0049,S01,2024-05-06,Online,Delivered,Debit Card
+O00699,C0045,S07,2025-11-25,Partner,Delivered,Cash
+O00700,C0082,S03,2025-12-25,Online,Delivered,Cash
+O00701,C0110,S01,2024-11-08,Retail Store,Delivered,UPI
+O00702,C0022,S05,2024-02-28,Online,Delivered,Net Banking
+O00703,C0002,S05,2024-07-13,Partner,Delivered,Cash
+O00704,C0023,S01,2025-01-10,Online,Delivered,UPI
+O00705,C0038,S03,2024-08-06,Online,Delivered,Net Banking
+O00706,C0043,S03,2024-12-28,Online,Delivered,Credit Card
+O00707,C0117,S04,2024-01-08,Online,Delivered,Debit Card
+O00708,C0115,S02,2025-07-03,Retail Store,Delivered,Cash
+O00709,C0051,S04,2024-12-05,Online,Delivered,Credit Card
+O00710,C0015,S01,2024-01-22,Online,Delivered,Net Banking
+O00711,C0107,S03,2025-03-15,Partner,Delivered,Cash
+O00712,C0111,S03,2025-12-18,Online,Delivered,Cash
+O00713,C0025,S07,2025-08-28,Partner,Delivered,Credit Card
+O00714,C0036,S02,2024-05-29,Retail Store,Delivered,Credit Card
+O00715,C0068,S03,2025-12-17,Partner,Processing,Credit Card
+O00716,C0035,S03,2024-10-14,Retail Store,Delivered,Credit Card
+O00717,C0061,S03,2025-09-13,Online,Delivered,Debit Card
+O00718,C0104,S03,2025-08-26,Partner,Delivered,Credit Card
+O00719,C0117,S06,2024-07-14,Online,Delivered,UPI
+O00720,C0039,S06,2025-04-30,Online,Delivered,Credit Card
+O00721,C0071,S06,2024-09-15,Partner,Processing,Debit Card
+O00722,C0006,S05,2024-03-03,Partner,Delivered,Cash
+O00723,C0027,S02,2024-01-04,Online,Delivered,Net Banking
+O00724,C0091,S06,2025-06-21,Retail Store,Delivered,Credit Card
+O00725,C0006,S06,2024-05-31,Retail Store,Returned,Debit Card
+O00726,C0015,S01,2025-10-26,Retail Store,Delivered,Debit Card
+O00727,C0081,S07,2024-01-11,Retail Store,Delivered,Debit Card
+O00728,C0033,S07,2025-10-03,Partner,Delivered,Credit Card
+O00729,C0019,S04,2024-04-05,Retail Store,Delivered,Credit Card
+O00730,C0040,S02,2024-06-30,Retail Store,Delivered,Credit Card
+O00731,C0032,S04,2025-10-22,Retail Store,Delivered,Net Banking
+O00732,C0015,S07,2024-01-14,Partner,Returned,Credit Card
+O00733,C0070,S06,2024-12-12,Partner,Delivered,Credit Card
+O00734,C0003,S07,2024-02-15,Online,Delivered,UPI
+O00735,C0050,S06,2024-04-25,Retail Store,Delivered,UPI
+O00736,C0016,S03,2024-03-27,Online,Delivered,Credit Card
+O00737,C0118,S04,2025-11-08,Retail Store,Returned,UPI
+O00738,C0019,S04,2025-04-02,Partner,Cancelled,Cash
+O00739,C0094,S03,2024-05-28,Online,Delivered,Credit Card
+O00740,C0089,S04,2025-09-08,Partner,Delivered,Credit Card
+O00741,C0092,S04,2025-06-23,Partner,Delivered,Credit Card
+O00742,C0027,S07,2024-01-18,Retail Store,Delivered,Credit Card
+O00743,C0109,S07,2024-05-22,Retail Store,Delivered,Net Banking
+O00744,C0007,S06,2024-04-18,Partner,Delivered,Cash
+O00745,C0010,S01,2025-08-05,Retail Store,Delivered,Credit Card
+O00746,C0020,S01,2025-10-19,Online,Delivered,Credit Card
+O00747,C0107,S03,2025-08-08,Partner,Delivered,Credit Card
+O00748,C0024,S07,2025-07-26,Partner,Cancelled,Cash
+O00749,C0047,S05,2024-12-09,Online,Delivered,Credit Card
+O00750,C0002,S07,2024-11-12,Online,Delivered,UPI
+O00751,C0006,S01,2024-11-18,Online,Returned,UPI
+O00752,C0087,S01,2024-12-05,Retail Store,Returned,Net Banking
+O00753,C0076,S07,2025-01-26,Retail Store,Delivered,UPI
+O00754,C0104,S06,2025-10-31,Online,Delivered,Credit Card
+O00755,C0100,S06,2025-01-31,Online,Delivered,Net Banking
+O00756,C0064,S01,2024-01-16,Online,Delivered,Debit Card
+O00757,C0041,S02,2024-10-29,Online,Delivered,Net Banking
+O00758,C0084,S02,2024-05-06,Partner,Delivered,Debit Card
+O00759,C0048,S01,2025-11-29,Retail Store,Delivered,Debit Card
+O00760,C0106,S05,2024-01-09,Online,Cancelled,Debit Card
+O00761,C0069,S07,2025-04-21,Online,Delivered,UPI
+O00762,C0036,S04,2024-02-09,Partner,Delivered,Cash
+O00763,C0008,S07,2025-01-05,Retail Store,Processing,Credit Card
+O00764,C0055,S03,2024-09-15,Partner,Delivered,Credit Card
+O00765,C0039,S07,2025-12-30,Retail Store,Returned,Net Banking
+O00766,C0097,S03,2024-06-17,Online,Delivered,Cash
+O00767,C0086,S05,2025-09-23,Online,Delivered,Debit Card
+O00768,C0064,S07,2024-11-20,Online,Cancelled,Cash
+O00769,C0096,S02,2025-03-06,Partner,Delivered,Credit Card
+O00770,C0105,S07,2024-05-07,Partner,Delivered,Cash
+O00771,C0023,S05,2025-09-01,Online,Delivered,Cash
+O00772,C0120,S04,2024-04-16,Retail Store,Delivered,Net Banking
+O00773,C0104,S01,2025-11-14,Retail Store,Cancelled,Credit Card
+O00774,C0016,S03,2025-04-20,Retail Store,Returned,Cash
+O00775,C0037,S03,2025-11-05,Retail Store,Delivered,Cash
+O00776,C0102,S03,2025-06-15,Partner,Delivered,Debit Card
+O00777,C0083,S04,2024-02-22,Partner,Delivered,Cash
+O00778,C0013,S06,2024-05-09,Partner,Delivered,Net Banking
+O00779,C0004,S05,2025-12-25,Partner,Returned,UPI
+O00780,C0100,S07,2025-01-22,Retail Store,Delivered,Debit Card
+O00781,C0075,S07,2024-04-15,Online,Delivered,Net Banking
+O00782,C0034,S02,2024-04-05,Online,Delivered,Debit Card
+O00783,C0063,S06,2024-03-19,Online,Delivered,Cash
+O00784,C0045,S04,2025-09-20,Partner,Delivered,Credit Card
+O00785,C0028,S07,2025-01-08,Online,Returned,UPI
+O00786,C0045,S06,2025-07-18,Partner,Delivered,Cash
+O00787,C0093,S04,2025-03-19,Retail Store,Delivered,Debit Card
+O00788,C0105,S01,2025-04-05,Online,Returned,Net Banking
+O00789,C0104,S03,2025-03-15,Online,Delivered,UPI
+O00790,C0041,S06,2024-01-12,Partner,Delivered,Cash
+O00791,C0014,S05,2024-10-11,Partner,Delivered,UPI
+O00792,C0016,S04,2024-06-24,Partner,Delivered,Cash
+O00793,C0017,S07,2025-02-16,Online,Returned,Net Banking
+O00794,C0061,S01,2025-03-01,Partner,Delivered,Debit Card
+O00795,C0090,S04,2025-05-20,Partner,Processing,UPI
+O00796,C0093,S04,2024-08-19,Online,Delivered,Debit Card
+O00797,C0015,S01,2024-11-07,Online,Delivered,Net Banking
+O00798,C0016,S05,2025-06-24,Online,Delivered,Cash
+O00799,C0107,S07,2024-09-05,Partner,Delivered,Credit Card
+O00800,C0028,S01,2025-11-17,Online,Delivered,Cash

@@ -1,0 +1,19 @@
+ProductID,ProductName,Category,UnitPrice,UnitCost,ProductStatus
+P001,Wireless Mouse,Electronics,16169.7,11109.46,Discontinued
+P002,Keyboard,Electronics,13903.24,7375.88,Active
+P003,Monitor,Electronics,25007.36,18354.04,Active
+P004,Headphones,Electronics,21822.36,11396.02,Discontinued
+P005,USB Hub,Electronics,1520.09,809.05,Active
+P006,Office Chair,Furniture,12846.16,9178.16,Active
+P007,Study Table,Furniture,26607.1,19800.22,Discontinued
+P008,Bookshelf,Furniture,23276.27,14682.62,Active
+P009,Desk Lamp,Furniture,20853.11,12650.38,Active
+P010,Notebook Pack,Office Supplies,21079.54,15328.09,Active
+P011,Pen Set,Office Supplies,21470.89,13355.51,Active
+P012,Printer Paper,Office Supplies,7775.78,3697.92,Active
+P013,Stapler,Office Supplies,6657.68,3733.82,Active
+P014,File Folder,Office Supplies,3977.87,2093.62,Active
+P015,Laptop Bag,Accessories,19814.97,9336.73,Discontinued
+P016,Webcam,Accessories,9344.97,5642.07,Active
+P017,Phone Stand,Accessories,5886.54,3465.1,Active
+P018,Power Bank,Accessories,24005.69,16867.51,Discontinued

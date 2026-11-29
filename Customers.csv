@@ -1,0 +1,121 @@
+CustomerID,CustomerName,Email,City,State,Segment,SignupDate
+C0001,Fahad Menon,fahad.menon1@example.com,Kochi,Kerala,Home Office,2022-07-18
+C0002,Sneha Pillai,sneha.pillai2@example.com,Thrissur,Kerala,Home Office,2021-07-29
+C0003,Fahad Ali,fahad.ali3@example.com,Kozhikode,Kerala,Home Office,2023-05-15
+C0004,Aarav Nair,aarav.nair4@example.com,Kozhikode,Kerala,Consumer,2022-04-22
+C0005,Rohan Reddy,rohan.reddy5@example.com,Kochi,Kerala,Home Office,2022-02-12
+C0006,Aisha Ali,aisha.ali6@example.com, kochi ,Kerala,Consumer,2023-07-09
+C0007,Nila Thomas,nila.thomas7@example.com,Kochi,Kerala,Consumer,2024-11-30
+C0008,Vishnu Varghese,vishnu.varghese8@example.com,Kannur,Kerala,Consumer,2022-03-17
+C0009,Kiran Varghese,kiran.varghese9@example.com,Kozhikode,Kerala,Consumer,2023-02-18
+C0010,Ananya Varghese,ananya.varghese10@example.com,Kollam,Kerala,Home Office,2022-06-26
+C0011,Kiran Nair,kiran.nair11@example.com,Bengaluru,Karnataka,Home Office,2021-09-13
+C0012,Adil Sharma,adil.sharma12@example.com,Kozhikode,Kerala,consumer,2022-08-24
+C0013,Devika Reddy,devika.reddy13@example.com,Kollam,Kerala,Home Office,2022-01-29
+C0014,Aisha Menon,aisha.menon14@example.com,Kochi,Kerala,Home Office,2022-04-12
+C0015,Kiran Thomas,kiran.thomas15@example.com,Kozhikode,Kerala,Consumer,2021-07-26
+C0016,Vishnu Thomas,vishnu.thomas16@example.com,Bengaluru,Karnataka,Home Office,2023-01-18
+C0017, Rahul Varghese ,rahul.varghese17@example.com,Kollam,Kerala,Consumer,2024-10-04
+C0018,Arjun Menon,arjun.menon18@example.com,Coimbatore,Tamil Nadu,Home Office,2021-12-17
+C0019,Rohan Pillai,,Thrissur,Kerala,Corporate,2023-02-17
+C0020,Arjun Ali,arjun.ali20@example.com,Palakkad,Kerala,Home Office,2022-10-27
+C0021,Devika Nair,devika.nair21@example.com,Palakkad,Kerala,Consumer,2022-10-09
+C0022,Vishnu Thomas,vishnu.thomas22@example.com,Kozhikode,Kerala,Consumer,2024-03-07
+C0023,Adil Varghese,adil.varghese23@example.com,Palakkad,Kerala,Home Office,2023-10-20
+C0024,Vishnu Das,vishnu.das24@example.com,Thrissur,Kerala,Corporate,2021-10-13
+C0025,Sneha Ali,sneha.ali25@example.com,Chennai,Tamil Nadu,Corporate,2024-04-12
+C0026,Vishnu Reddy,vishnu.reddy26@example.com,Trivandrum,,Corporate,2022-03-26
+C0027,Rahul Ali,rahul.ali27@example.com,Bengaluru,Karnataka,Consumer,2021-04-07
+C0028,Devika Menon,devika.menon28@example.com,Thrissur,Kerala,Home Office,2021-11-24
+C0029,Kiran Sharma,kiran.sharma29@example.com,Coimbatore,Tamil Nadu,Consumer,2023-02-28
+C0030,Vishnu Reddy,vishnu.reddy30@example.com,Bengaluru,Karnataka,Home Office,2022-05-30
+C0031,Rohan Nair,rohan.nair31@example.com,Kozhikode,Kerala,Home Office,2024-01-05
+C0032,Kiran Thomas,kiran.thomas32@example.com,Kollam,Kerala,Consumer,2022-08-25
+C0033,Vishnu Kumar,vishnu.kumar33@example.com,Bengaluru,Karnataka,Consumer,2025-01-18
+C0034, Adil Thomas ,adil.thomas34@example.com,Chennai,Tamil Nadu,Consumer,2023-11-06
+C0035,Adil Menon,adil.menon35@example.com,Kannur,Kerala,Home Office,2023-11-06
+C0036,Nila Pillai,nila.pillai36@example.com,Thrissur,Kerala,Corporate,2021-11-27
+C0037,Rohan Ali,rohan.ali37@example.com,Kochi,Kerala,Home Office,2022-10-26
+C0038,Diya Nair,,Kozhikode,Kerala,Corporate,2022-09-22
+C0039,Sneha Nair,sneha.nair39@example.com,Palakkad,Kerala,Home Office,2021-06-11
+C0040,Ananya Das,ananya.das40@example.com,Kozhikode,Kerala,Home Office,2021-09-15
+C0041,Rahul Das,rahul.das41@example.com,Chennai,Tamil Nadu,Consumer,2022-06-27
+C0042,Rohan Reddy,rohan.reddy42@example.com,Trivandrum,Kerala,Consumer,2024-01-10
+C0043,Kiran Pillai,kiran.pillai43@example.com,Kannur,Kerala,Corporate,2024-10-07
+C0044,Fahad Varghese,fahad.varghese44@example.com,Bengaluru,Karnataka,Home Office,2023-07-14
+C0045,Ananya Pillai,ananya.pillai45@example.com,Palakkad,Kerala,Consumer,2022-11-24
+C0046,Aarav Reddy,aarav.reddy46@example.com,Chennai,Tamil Nadu,Consumer,2024-04-20
+C0047,Sneha Nair,sneha.nair47@example.com,Kozhikode,Kerala,Home Office,2024-07-16
+C0048,Aarav Pillai,aarav.pillai48@example.com,Kozhikode,Kerala,Consumer,2022-11-08
+C0049,Ananya Ali,ananya.ali49@example.com,Palakkad,Kerala,Corporate,2024-10-02
+C0050,Diya Pillai,diya.pillai50@example.com,Chennai,Tamil Nadu,Consumer,2025-01-21
+C0051, Adil Reddy ,adil.reddy51@example.com,Coimbatore,Tamil Nadu,Corporate,2022-05-13
+C0052,Kiran Das,kiran.das52@example.com,Trivandrum,Kerala,Consumer,2021-07-13
+C0053,Ananya Sharma,ananya.sharma53@example.com,Kollam,Kerala,Corporate,2023-04-22
+C0054,Diya Nair,diya.nair54@example.com,Kozhikode,Kerala,Consumer,2023-04-05
+C0055,Aisha Varghese,aisha.varghese55@example.com,Kozhikode,Kerala,Consumer,2022-01-28
+C0056,Sneha Ali,sneha.ali56@example.com,Bengaluru,Karnataka,Consumer,2023-05-15
+C0057,Rahul Thomas,,Bengaluru,Karnataka,Consumer,2021-06-04
+C0058,Diya Ali,diya.ali58@example.com,Kozhikode,Kerala,Consumer,2024-08-28
+C0059,Rohan Nair,rohan.nair59@example.com,Kozhikode,Kerala,Consumer,2021-12-07
+C0060,Vishnu Das,vishnu.das60@example.com,Bengaluru,Karnataka,Consumer,2023-04-02
+C0061,Adil Nair,adil.nair61@example.com,Thrissur,Kerala,Corporate,2021-01-05
+C0062,Vishnu Thomas,vishnu.thomas62@example.com,Bengaluru,Karnataka,Corporate,2023-05-17
+C0063,Aisha Ali,aisha.ali63@example.com,Bengaluru,Karnataka,Consumer,2022-01-24
+C0064,Arjun Pillai,arjun.pillai64@example.com,Kochi,Kerala,Home Office,2024-01-16
+C0065,Aarav Varghese,aarav.varghese65@example.com,Kochi,Kerala,Consumer,2024-04-11
+C0066,Diya Ali,diya.ali66@example.com,Chennai,Tamil Nadu,Consumer,2021-04-27
+C0067,Rohan Menon,rohan.menon67@example.com,Thrissur,Kerala,Consumer,2024-05-03
+C0068, Ananya Pillai ,ananya.pillai68@example.com,Trivandrum,Kerala,Consumer,2024-03-12
+C0069,Sneha Reddy,sneha.reddy69@example.com,Coimbatore,Tamil Nadu,Consumer,2024-06-22
+C0070,Ananya Sharma,ananya.sharma70@example.com,Coimbatore,Tamil Nadu,Home Office,2023-12-07
+C0071,Meera Thomas,meera.thomas71@example.com,Palakkad,Kerala,Home Office,2025-01-06
+C0072,Meera Pillai,meera.pillai72@example.com,Kannur,Kerala,Corporate,2021-09-26
+C0073,Fahad Thomas,fahad.thomas73@example.com,Bengaluru,Karnataka,Corporate,2021-05-29
+C0074,Aarav Das,aarav.das74@example.com,Coimbatore,Tamil Nadu,Home Office,2021-07-24
+C0075,Ananya Ali,ananya.ali75@example.com,Palakkad,Kerala,Home Office,2022-06-28
+C0076,Rahul Varghese,,Kozhikode,Kerala,Consumer,2023-01-27
+C0077,Arjun Kumar,arjun.kumar77@example.com,Bengaluru,Karnataka,Home Office,2024-12-11
+C0078,Arjun Reddy,arjun.reddy78@example.com,Chennai,Tamil Nadu,Consumer,2024-09-29
+C0079,Devika Ali,devika.ali79@example.com,Kannur,Kerala,Home Office,2021-08-01
+C0080,Adil Kumar,adil.kumar80@example.com,Kannur,Kerala,Consumer,2021-08-08
+C0081,Aisha Ali,aisha.ali81@example.com,Thrissur,Kerala,Corporate,2022-08-01
+C0082,Nila Pillai,nila.pillai82@example.com,Kollam,Kerala,Consumer,2024-11-08
+C0083,Fahad Thomas,fahad.thomas83@example.com,Chennai,Tamil Nadu,Corporate,2022-05-30
+C0084,Adil Nair,adil.nair84@example.com,Kozhikode,Kerala,Home Office,2023-05-18
+C0085, Devika Thomas ,devika.thomas85@example.com,Kochi,Kerala,Consumer,2022-11-15
+C0086,Kiran Kumar,kiran.kumar86@example.com,Kannur,Kerala,Consumer,2023-06-24
+C0087,Rohan Sharma,rohan.sharma87@example.com,Chennai,Tamil Nadu,Consumer,2021-08-18
+C0088,Ananya Kumar,ananya.kumar88@example.com,Chennai,Tamil Nadu,Consumer,2023-01-27
+C0089,Nila Ali,nila.ali89@example.com,Thrissur,Kerala,Corporate,2021-09-19
+C0090,Aarav Thomas,aarav.thomas90@example.com,Kollam,Kerala,Consumer,2023-01-03
+C0091,Sneha Pillai,sneha.pillai91@example.com,Kozhikode,Kerala,Corporate,2024-02-21
+C0092,Adil Sharma,adil.sharma92@example.com,Coimbatore,Tamil Nadu,Home Office,2021-11-13
+C0093,Adil Pillai,adil.pillai93@example.com,Thrissur,Kerala,Consumer,2023-04-25
+C0094,Aarav Kumar,aarav.kumar94@example.com,Kollam,Kerala,Corporate,2024-10-03
+C0095,Devika Pillai,,Kannur,Kerala,Consumer,2024-12-07
+C0096,Ananya Sharma,ananya.sharma96@example.com,Kochi,Kerala,Corporate,2022-04-01
+C0097,Sneha Das,sneha.das97@example.com,Kollam,Kerala,Corporate,2022-04-12
+C0098,Sneha Nair,sneha.nair98@example.com,Palakkad,Kerala,Corporate,2022-11-04
+C0099,Arjun Menon,arjun.menon99@example.com,Kannur,Kerala,Corporate,2024-08-06
+C0100,Rohan Sharma,rohan.sharma100@example.com,Chennai,Tamil Nadu,Corporate,2021-02-26
+C0101,Ananya Thomas,ananya.thomas101@example.com,Thrissur,Kerala,Home Office,2022-06-28
+C0102, Aarav Menon ,aarav.menon102@example.com,Coimbatore,Tamil Nadu,Corporate,2022-12-09
+C0103,Aisha Varghese,aisha.varghese103@example.com,Trivandrum,Kerala,Home Office,2023-11-14
+C0104,Ananya Sharma,ananya.sharma104@example.com,Coimbatore,Tamil Nadu,Consumer,2022-06-06
+C0105,Aarav Sharma,aarav.sharma105@example.com,Kochi,Kerala,Home Office,2024-01-08
+C0106,Fahad Pillai,fahad.pillai106@example.com,Kollam,Kerala,Corporate,2021-05-24
+C0107,Fahad Varghese,fahad.varghese107@example.com,Coimbatore,Tamil Nadu,Corporate,2024-09-20
+C0108,Devika Menon,devika.menon108@example.com,Kannur,Kerala,Home Office,2022-09-26
+C0109,Fahad Sharma,fahad.sharma109@example.com,Kollam,Kerala,Corporate,2024-11-28
+C0110,Arjun Ali,arjun.ali110@example.com,Thrissur,Kerala,Consumer,2023-05-12
+C0111,Fahad Sharma,fahad.sharma111@example.com,Thrissur,Kerala,Home Office,2024-03-11
+C0112,Arjun Sharma,arjun.sharma112@example.com,Chennai,Tamil Nadu,Consumer,2022-09-15
+C0113,Arjun Pillai,arjun.pillai113@example.com,Trivandrum,Kerala,Home Office,2024-05-27
+C0114,Fahad Varghese,,Bengaluru,Karnataka,Corporate,2023-06-25
+C0115,Fahad Pillai,fahad.pillai115@example.com,Chennai,Tamil Nadu,Corporate,2021-12-14
+C0116,Fahad Menon,fahad.menon116@example.com,Kannur,Kerala,Home Office,2024-09-21
+C0117,Fahad Reddy,fahad.reddy117@example.com,Kollam,Kerala,Consumer,2022-04-27
+C0118,Fahad Thomas,fahad.thomas118@example.com,Palakkad,Kerala,Consumer,2021-10-29
+C0119, Aarav Nair ,aarav.nair119@example.com,Palakkad,Kerala,Corporate,2024-06-05
+C0120,Devika Menon,devika.menon120@example.com,Bengaluru,Karnataka,Corporate,2024-07-13
